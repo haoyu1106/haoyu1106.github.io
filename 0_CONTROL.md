@@ -15,6 +15,8 @@ Reader: Hao and the site maintainer. Owner: the personal homepage maintainer.
 The authoritative content and maintenance contract is
 `/Users/hao/OneDrive/01_Work/71_Record/HOMEPAGE_CONTRACT.md`.
 Facts and Hao-approved wording stay in the Record named by that contract.
+Public Record changes that affect this site also refresh the public CV PDF in the same pass
+(contract § Public-surface chain with the CV). `check_homepage.py` is the join gate.
 For research illustrations, follow `/Users/hao/OneDrive/01_Work/71_Record/0_CONTROL.md`
 section "Public homepage profile". It routes to the existing PPT/Keynote asset catalog and
 Schematic Library before any image selection or creation.
